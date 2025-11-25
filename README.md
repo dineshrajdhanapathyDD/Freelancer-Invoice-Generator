@@ -7,6 +7,10 @@ A simple, elegant, single-page web application for creating professional invoice
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 
+
+## 🔗 Live Demo:
+👉 https://dineshrajdhanapathydd.github.io/Freelancer-Invoice-Generator/
+
 ## ✨ Features
 
 - **Single-File Application** - Everything in one HTML file, no dependencies
